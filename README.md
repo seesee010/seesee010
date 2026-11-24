@@ -27,7 +27,9 @@ Repos that were `vibe-coded` or built with `agentic engineering` are labeled wit
 ## Contact
 Email: seesee010.kernel@gmail.com
 
+<!-- Wave animation:
 ![animation](https://camo.githubusercontent.com/7a2c40a55b2553878930d916bcd51401d55f32bd8a8433dcdb3ef64e4a56703c/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303a4237314331432c3130303a464638463030266865696768743d39322673656374696f6e3d666f6f746572)
+--->
 
 <!---
 seesee010/seesee010 is a special repo because
