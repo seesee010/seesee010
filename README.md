@@ -9,6 +9,9 @@ https://github.com/Ileriayo/markdown-badges
 # Future Plans
 I'm planning to switch away from GitHub.
 
+# Languages
+If you wanna know which languages I've already worked with... there *might* be a website out there...
+
 ## Info
 Repos that were `vibe-coded` or built with `agentic engineering` are labeled with the following badges in their `README`:
 
